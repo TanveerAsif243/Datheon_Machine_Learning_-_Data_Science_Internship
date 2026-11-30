@@ -46,11 +46,10 @@ The goal is to predict a flower's species from four measurements: sepal length, 
 ### Visualizations
  screenshots are here:
 
-```markdown
 ![Pairplot](images/pairplot.png)
 ![Confusion Matrices](images/confusion_matrix.png)
 ![Decision Boundaries](images/decision_boundary.png)
-```
+
 
 ## Tech Stack
 
